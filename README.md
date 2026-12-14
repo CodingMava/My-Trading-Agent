@@ -5,12 +5,6 @@ day it paper trades the strategies that have earned it through the profitability
 Telegram; it **never places real orders**. US stocks are researched with the same tools, and their
 signals come to you to place by hand.
 
-> **Current mode: NO TRADE.** Nothing tested so far makes money after costs in a way that beats chance:
-> not the original nine intraday rules (audit, 2026-10-08), and not the twenty-three pre-registered
-> hypotheses of seven research rounds. The daily paper-trading run records NO TRADE until a strategy
-> passes the profitability gate. New rounds on the same data are paused, and the two strongest
-> near-misses are being judged on new sessions instead ([why](#research-status-a-forward-test-instead-of-more-rounds-2026-10-13)).
-
 ## Audit results (2026-10-08)
 
 Each rule was replayed with the project's own indicator code, its 1% stop / 2% target, and realistic
