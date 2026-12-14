@@ -1,6 +1,6 @@
 # My Trading Agent
 
-A research-first trading system for Indian equities (NSE), with a US paper account alongside. Once a
+A trading system made for profitable trades in Indian equities (NSE), with a US paper account alongside. Once a
 day it paper trades the strategies that have earned it through the profitability gate and reports on
 Telegram; it **never places real orders**. US stocks are researched with the same tools, and their
 signals come to you to place by hand.
